@@ -1,0 +1,16 @@
+.parent{
+    margin: 100px 500px;
+    padding:100px ;
+    
+}
+.child{
+    background-color: rgb(144, 122, 164);
+    color: white;
+    text-align: center;
+   line-height: 120px;
+   border: 0 solid ;
+    
+}
+.parent .child:hover{
+   border-radius: 100%;
+}

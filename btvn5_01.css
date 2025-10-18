@@ -1,0 +1,17 @@
+.parent{
+    margin: 100px 400px;
+    padding:100px ;
+}
+.child{ 
+    text-align: center;
+    background-color:#86817a ;
+    line-height: 150px;
+    opacity: 0.3;
+     color: white;
+ 
+}
+.child:hover{
+    background-color: blueviolet;
+    opacity: 1;
+    transition: 2s ease-in;
+}

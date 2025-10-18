@@ -1,0 +1,15 @@
+.parent{
+  margin: 100px 600px;
+  
+    
+}
+.child{
+    background-color: rgb(144, 122, 164);
+    color: white;
+    text-align: center;
+   line-height: 120px;
+    
+}
+.parent .child:hover{
+   transform: rotate(-40deg);
+}

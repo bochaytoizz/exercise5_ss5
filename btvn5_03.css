@@ -1,0 +1,14 @@
+.parent{
+    margin: 100px 400px;
+    padding:100px ;
+}
+.child{
+    background-color: rgb(144, 122, 164);
+    color: white;
+    text-align: center;
+    line-height: 150px;
+}
+
+.child:hover{
+    scale: 0.8;
+}
